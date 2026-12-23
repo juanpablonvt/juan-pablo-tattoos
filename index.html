@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Juan Pablo Tattoos, tatuador en Recreo, Santa Fe</title>
+<meta name="description" content="Tatuajes a medida en Recreo, Santa Fe. Mirá los trabajos y pedí tu turno por WhatsApp.">
+<meta name="theme-color" content="#0b0b0b">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;700&family=Pirata+One&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="fotos/juan-pablo.webp">
+<style>
+/* Colores de Inkmetría. Letra gótica, como el lettering que tatúa Juan Pablo. */
+:root{--fondo:#0b0b0b;--oro:#f2b91b;--oro2:#ffd45c;--texto:#f4f4f4;--suave:#a6a6a6;--linea:#272727;--pad:clamp(20px,5vw,72px)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;background:var(--fondo)}
+body{color:var(--texto);font:400 18px/1.55 "Familjen Grotesk",system-ui,sans-serif}
+h1,h2{font-family:"Pirata One","Old English Text MT",serif;font-weight:400;line-height:.86;color:var(--oro)}
+h2{font-size:clamp(58px,8vw,116px)}
+:focus-visible{outline:3px solid var(--oro2);outline-offset:4px}
+.boton{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:60px;padding:14px 32px;background:var(--oro);color:#0b0b0b;font-weight:700;font-size:20px;line-height:1.2;text-decoration:none;border-radius:4px;transition:background .2s}
+.boton:hover{background:var(--oro2)}
+.boton svg{width:24px;height:24px;fill:currentColor;flex:none}
+
+.hero{position:relative;min-height:min(100svh,1000px);display:flex;flex-direction:column;justify-content:flex-end;padding:48px var(--pad) clamp(40px,6vw,80px);overflow:hidden}
+.hero .foto{position:absolute;top:0;right:0;width:62%;height:100%;object-fit:cover;object-position:50% 38%;
+  -webkit-mask-image:linear-gradient(90deg,transparent,#000 42%);mask-image:linear-gradient(90deg,transparent,#000 42%)}
+.hero::after{content:"";position:absolute;inset:auto 0 0;height:38%;background:linear-gradient(transparent,var(--fondo))}
+.hero>div{position:relative;z-index:1}
+.hero h1{font-size:clamp(92px,min(16.5vw,27svh),260px);line-height:.8;margin-left:-.02em}
+.hero h1 span{display:block}
+.hero p{font-size:clamp(19px,1.7vw,24px);line-height:1.4;max-width:24em;margin:clamp(34px,4vw,60px) 0 26px}
+
+section{padding:clamp(72px,9vw,130px) var(--pad)}
+.trabajos{padding-top:clamp(56px,6vw,90px)}
+.trabajos h2{margin-bottom:clamp(28px,4vw,56px)}
+.grilla{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(6px,.8vw,12px)}
+.grilla button{padding:0;border:0;background:#141414;aspect-ratio:3/4;overflow:hidden;cursor:zoom-in;display:block;width:100%}
+.grilla button:first-child{grid-area:span 2/span 2;aspect-ratio:auto}
+.grilla img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.grilla button:hover img{transform:scale(1.04)}
+
+.pasos{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40px 6vw}
+.pasos ol{list-style:none;padding:0;counter-reset:p}
+.pasos li{counter-increment:p;display:grid;grid-template-columns:70px 1fr;padding:26px 0;border-bottom:1px solid var(--linea)}
+.pasos li:first-child{padding-top:0}
+.pasos li::before{content:counter(p);font:400 56px/.8 "Pirata One",serif;color:var(--oro)}
+.pasos h3{font-size:24px;line-height:1.2;margin-bottom:6px}
+.pasos li p{color:var(--suave);max-width:34em}
+
+.cierre{background:var(--oro);color:#0b0b0b;display:flex;flex-wrap:wrap;gap:36px 60px;align-items:center;justify-content:space-between}
+.cierre h2{color:inherit}
+.cierre p{margin-top:22px;font-size:20px;max-width:28em}
+.cierre .boton{background:#0b0b0b;color:var(--oro)}
+.cierre .boton:hover{background:#272727}
+.cierre :focus-visible{outline-color:#0b0b0b}
+
+footer{padding:40px var(--pad);color:var(--suave)}
+
+dialog{border:0;padding:0;margin:auto;background:none;max-width:none;max-height:none}
+dialog::backdrop{background:rgb(0 0 0/.92)}
+dialog img{display:block;max-width:94vw;max-height:86svh}
+dialog .cerrar{position:fixed;top:14px;right:14px;min-height:48px;padding:0 20px;border:0;border-radius:4px;background:var(--oro);color:#0b0b0b;font:700 17px "Familjen Grotesk",sans-serif;cursor:pointer}
+
+@media(max-width:760px){
+  .hero{min-height:min(100svh,820px);padding-bottom:28px}
+  .hero .foto{width:100%;height:80%;object-position:52% 30%;-webkit-mask-image:linear-gradient(#000 62%,transparent);mask-image:linear-gradient(#000 62%,transparent)}
+  .hero h1{font-size:min(29vw,132px)}
+  .hero p{margin:30px 0 20px}
+  .boton{width:100%}
+  .grilla{grid-template-columns:1fr 1fr;margin-inline:calc(var(--pad)*-1 + 6px)}
+  .pasos{grid-template-columns:minmax(0,1fr)}
+  .pasos li{grid-template-columns:52px 1fr}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="wa" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.1-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.200-1.200l-.3-.2-3 .8.8-2.900-.2-.3A8.200 8.200 0 1 1 12 20.200Zm4.500-6.100c-.2-.1-1.500-.7-1.700-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.200-.3.200-.5.100a6.700 6.700 0 0 1-3.300-2.900c-.3-.4.300-.4.700-1.300.1-.2 0-.3 0-.4l-.8-1.800c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.8.8-1.100 1.900-.7 3a10 10 0 0 0 4.600 4.700c1.700.7 2.400.8 3.200.7.500-.1 1.500-.6 1.700-1.200.2-.6.2-1.100.2-1.200l-.4-.2Z"/></symbol></svg>
+
+<main>
+<div class="hero">
+  <img class="foto" src="fotos/juan-pablo.webp" alt="Juan Pablo, tatuador, sentado a su mesa de trabajo" width="1333" height="2000">
+  <div>
+    <h1><span>Juan</span> <span>Pablo</span> <span>Tattoos</span></h1>
+    <p>Tatuajes a medida en Recreo, Santa&nbsp;Fe. Vos traés la idea, yo la dibujo para tu piel.</p>
+    <a class="boton" data-wa><svg aria-hidden="true"><use href="#wa"/></svg>Pedir un turno</a>
+  </div>
+</div>
+
+<section class="trabajos" id="trabajos">
+  <h2>Trabajos</h2>
+  <div class="grilla">
+    <button><img src="fotos/tigres.webp" alt="Espalda con dos tigres y escrituras sak yant"></button>
+    <button><img src="fotos/dragon.webp" alt="Dragón con las alas abiertas en la espalda" loading="lazy"></button>
+    <button><img src="fotos/cuello.webp" alt="Tribal negro en el cuello" loading="lazy"></button>
+    <button><img src="fotos/flor.webp" alt="Flor con líneas fluidas en espalda y hombro" loading="lazy"></button>
+    <button><img src="fotos/mariposas.webp" alt="Brazo completo en rojo con mariposas y humo" loading="lazy"></button>
+    <button><img src="fotos/pecho.webp" alt="Espada y ramas en el pecho" loading="lazy"></button>
+    <button><img src="fotos/letras-mano.webp" alt="Letras «Nunca fue suerte» en la mano" loading="lazy"></button>
+    <button><img src="fotos/futbolista.webp" alt="Futbolista con la 10 y el sol en la pierna" loading="lazy"></button>
+    <button><img src="fotos/angel.webp" alt="Ángel, cruz y paloma en el antebrazo" loading="lazy"></button>
+    <button><img src="fotos/ojos.webp" alt="Tres ojos en negro pleno en la pantorrilla" loading="lazy"></button>
+    <button><img src="fotos/flores-mano.webp" alt="Flores con detalles rojos en mano y muñeca" loading="lazy"></button>
+    <button><img src="fotos/rama.webp" alt="Rama fina que rodea el antebrazo" loading="lazy"></button>
+    <button><img src="fotos/nombre.webp" alt="Nombre en letra cursiva en el antebrazo" loading="lazy"></button>
+  </div>
+</section>
+
+<section class="pasos" id="pasos">
+  <h2>De la idea<br>a la piel</h2>
+  <ol>
+    <li><div><h3>Me contás qué querés</h3><p>Una foto, un dibujo o una frase alcanzan. Vemos la zona, el tamaño y el presupuesto.</p></div></li>
+    <li><div><h3>Preparo el diseño</h3><p>Lo armo para vos y lo ajustamos hasta que te guste.</p></div></li>
+    <li><div><h3>Probamos el calco</h3><p>Lo apoyo en tu piel y lo mirás en el espejo. Recién cuando decís que sí, empezamos.</p></div></li>
+    <li><div><h3>Tatuamos</h3><p>Al terminar te explico cómo cuidarlo, y si te queda una duda me escribís.</p></div></li>
+  </ol>
+</section>
+
+<section class="cierre">
+  <div><h2>¿Lo hacemos?</h2><p>Escribime por WhatsApp y mandame fotos de lo que te gusta.</p></div>
+  <a class="boton" data-wa><svg aria-hidden="true"><use href="#wa"/></svg>Pedir un turno</a>
+</section>
+</main>
+<footer>Juan Pablo Tattoos · Recreo, Santa Fe</footer>
+
+<dialog aria-label="Foto ampliada"><img alt=""><button class="cerrar">Cerrar</button></dialog>
+
+<script>
+const WHATSAPP='5493425395546',MENSAJE='Hola Juan Pablo, quiero pedir un turno para tatuarme.';
+document.querySelectorAll('[data-wa]').forEach(a=>{a.href=`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(MENSAJE)}`});
+const d=document.querySelector('dialog'),g=d.querySelector('img');
+document.querySelectorAll('.grilla button').forEach(b=>b.addEventListener('click',()=>{const i=b.querySelector('img');g.src=i.src;g.alt=i.alt;d.showModal()}));
+d.addEventListener('click',()=>d.close());
+</script>
+</body>
+</html>
